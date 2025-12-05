@@ -1,0 +1,21 @@
+{
+    "name": "C++ Lab 4",
+    "build": {
+        "dockerfile": "../Dockerfile"
+    },
+    "customizations": {
+        "vscode": {
+            "extensions": [
+                "ms-vscode.cpptools",
+                "ms-vscode.cmake-tools"
+            ]
+        }
+    },
+    "runArgs": [
+        "--cap-add=SYS_PTRACE",
+        "--security-opt",
+        "seccomp=unconfined"
+    ],
+    "workspaceFolder": "/workspace/laba4",
+    "postCreateCommand": "echo 'Container ready! Run: mkdir build && cd build && cmake .. && make'"
+}
